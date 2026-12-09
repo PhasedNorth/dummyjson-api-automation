@@ -1,0 +1,67 @@
+name: API Automation Tests
+
+on:
+  push:
+    branches:
+      - main
+      - 'feature/**'
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  api-tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+
+    env:
+      DOTNET_NOLOGO: true
+      DOTNET_CLI_TELEMETRY_OPTOUT: true
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Configure .NET SDK
+        uses: actions/setup-dotnet@v6
+        with:
+          global-json-file: global.json
+
+      - name: Restore locked dependencies
+        run: >
+          dotnet restore
+          tests/DummyJson.ApiTests/DummyJson.ApiTests.csproj
+          --locked-mode
+
+      - name: Build Release configuration
+        run: >
+          dotnet build
+          tests/DummyJson.ApiTests/DummyJson.ApiTests.csproj
+          --configuration Release
+          --no-restore
+          -warnaserror
+
+      - name: Execute API regression tests
+        run: >
+          dotnet test
+          tests/DummyJson.ApiTests/DummyJson.ApiTests.csproj
+          --configuration Release
+          --no-build
+          --logger "trx;LogFileName=api-tests.trx"
+          --results-directory TestResults
+
+      - name: Verify mandatory test results
+        run: python3 scripts/verify-test-results.py TestResults/api-tests.trx
+
+      - name: Upload test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: api-test-results
+          path: TestResults/*.trx
+          retention-days: 7
+          if-no-files-found: warn
