@@ -1,0 +1,12 @@
+{
+  "products": [
+    {
+      "id": 15,
+      "title": "Wooden Bathroom Sink With Mirror",
+      "price": 799.99
+    }
+  ],
+  "total": 194,
+  "skip": 14,
+  "limit": 1
+}
