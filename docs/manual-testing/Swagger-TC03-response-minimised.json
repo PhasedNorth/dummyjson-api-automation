@@ -1,0 +1,157 @@
+{
+  "users": [
+    {
+      "id": 8,
+      "hair": {
+        "color": "Red"
+      }
+    },
+    {
+      "id": 11,
+      "hair": {
+        "color": "Red"
+      }
+    },
+    {
+      "id": 13,
+      "hair": {
+        "color": "Red"
+      }
+    },
+    {
+      "id": 20,
+      "hair": {
+        "color": "Red"
+      }
+    },
+    {
+      "id": 23,
+      "hair": {
+        "color": "Red"
+      }
+    },
+    {
+      "id": 25,
+      "hair": {
+        "color": "Red"
+      }
+    },
+    {
+      "id": 36,
+      "hair": {
+        "color": "Red"
+      }
+    },
+    {
+      "id": 39,
+      "hair": {
+        "color": "Red"
+      }
+    },
+    {
+      "id": 52,
+      "hair": {
+        "color": "Red"
+      }
+    },
+    {
+      "id": 53,
+      "hair": {
+        "color": "Red"
+      }
+    },
+    {
+      "id": 70,
+      "hair": {
+        "color": "Red"
+      }
+    },
+    {
+      "id": 80,
+      "hair": {
+        "color": "Red"
+      }
+    },
+    {
+      "id": 87,
+      "hair": {
+        "color": "Red"
+      }
+    },
+    {
+      "id": 106,
+      "hair": {
+        "color": "Red"
+      }
+    },
+    {
+      "id": 108,
+      "hair": {
+        "color": "Red"
+      }
+    },
+    {
+      "id": 128,
+      "hair": {
+        "color": "Red"
+      }
+    },
+    {
+      "id": 140,
+      "hair": {
+        "color": "Red"
+      }
+    },
+    {
+      "id": 141,
+      "hair": {
+        "color": "Red"
+      }
+    },
+    {
+      "id": 144,
+      "hair": {
+        "color": "Red"
+      }
+    },
+    {
+      "id": 148,
+      "hair": {
+        "color": "Red"
+      }
+    },
+    {
+      "id": 154,
+      "hair": {
+        "color": "Red"
+      }
+    },
+    {
+      "id": 161,
+      "hair": {
+        "color": "Red"
+      }
+    },
+    {
+      "id": 163,
+      "hair": {
+        "color": "Red"
+      }
+    },
+    {
+      "id": 170,
+      "hair": {
+        "color": "Red"
+      }
+    },
+    {
+      "id": 205,
+      "hair": {
+        "color": "Red"
+      }
+    }
+  ],
+  "total": 25,
+  "skip": 0,
+  "limit": 25
+}

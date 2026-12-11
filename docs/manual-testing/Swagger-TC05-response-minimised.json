@@ -1,0 +1,12 @@
+{
+  "products": [
+    {
+      "id": 123,
+      "title": "iPhone 13 Pro",
+      "price": 1099.99
+    }
+  ],
+  "total": 1,
+  "skip": 0,
+  "limit": 1
+}

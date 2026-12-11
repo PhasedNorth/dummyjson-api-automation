@@ -200,6 +200,17 @@ and Ubuntu 24.04 LTS.
 
 The machine-readable TRX quality gate also passed.
 
+## Manual API Testing Evidence
+
+Manual API discovery was performed using curl to establish expected responses, payload structures and API behaviour before implementing the automated scenarios.
+
+A subsequent Swagger UI walkthrough documented the OpenAPI contract and observed API responses independently of automated regression testing.
+
+- [Manual testing evidence and results](docs/manual-testing/evidence.md)
+- [TC01 authentication evidence (PDF)](docs/manual-testing/Swagger-TC01-redacted.pdf)
+
+Authentication tokens have been redacted from the published evidence.
+
 ## Security Considerations
 
 The authentication credentials belong to a publicly
